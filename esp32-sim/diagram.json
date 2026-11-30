@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "author": "Sensor de suelo simulado",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnRegar",
+      "top": -60,
+      "left": 220,
+      "attrs": { "color": "blue", "label": "Regar", "bounce": "0" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnFertilizar",
+      "top": 20,
+      "left": 220,
+      "attrs": { "color": "green", "label": "Fertilizar", "bounce": "0" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnSobrefertilizar",
+      "top": 100,
+      "left": 220,
+      "attrs": { "color": "red", "label": "Sobrefertilizar", "bounce": "0" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnSequia",
+      "top": 180,
+      "left": 220,
+      "attrs": { "color": "yellow", "label": "Sequía", "bounce": "0" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "btnRegar:1.l", "esp:12", "blue", [ "h0" ] ],
+    [ "btnRegar:2.r", "esp:GND.2", "black", [ "h0" ] ],
+    [ "btnFertilizar:1.l", "esp:13", "green", [ "h0" ] ],
+    [ "btnFertilizar:2.r", "esp:GND.2", "black", [ "h0" ] ],
+    [ "btnSobrefertilizar:1.l", "esp:14", "red", [ "h0" ] ],
+    [ "btnSobrefertilizar:2.r", "esp:GND.2", "black", [ "h0" ] ],
+    [ "btnSequia:1.l", "esp:27", "gold", [ "h0" ] ],
+    [ "btnSequia:2.r", "esp:GND.2", "black", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}

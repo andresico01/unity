@@ -1,0 +1,36 @@
+# ===== Registros (logs) =====
+*.log
+create.log
+
+# ===== Cosas grandes o locales que no van al repositorio =====
+# Editor de Unity instalado (varios GB)
+Editors/
+# Copia de seguridad de la app Android que se quitó
+_respaldo_tablet/
+*.apk
+*.aab
+
+# ===== Unity (se regenera al abrir el proyecto) =====
+SueloSim/[Ll]ibrary/
+SueloSim/[Tt]emp/
+SueloSim/[Oo]bj/
+SueloSim/[Ll]ogs/
+SueloSim/[Uu]ser[Ss]ettings/
+SueloSim/[Bb]uild/
+SueloSim/[Bb]uilds/
+SueloSim/.utmp/
+SueloSim/MemoryCaptures/
+*.csproj
+*.sln
+*.pidb
+*.userprefs
+.vs/
+
+# ===== PlatformIO (compilados del ESP32) =====
+esp32-sim/.pio/
+esp32-sim/.vscode/*
+!esp32-sim/.vscode/extensions.json
+
+# ===== Sistema =====
+.DS_Store
+.vscode/
